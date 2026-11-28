@@ -68,7 +68,7 @@ body {
             rgba(38, 61, 50, 0.25),
             rgba(38, 61, 50, 0.25)
         ),
-        url("images/image.jpeg");
+        url("image.jpeg");
 
     background-size: cover;
     background-position: center;
